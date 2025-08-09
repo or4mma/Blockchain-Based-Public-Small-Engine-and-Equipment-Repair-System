@@ -5,6 +5,11 @@ authors = []
 telemetry = true
 cache_dir = './.cache'
 requirements = []
+[contracts.equipment-rental]
+path = 'contracts/equipment-rental.clar'
+clarity_version = 2
+epoch = 2.5
+
 [contracts.parts-tracking]
 path = 'contracts/parts-tracking.clar'
 clarity_version = 2
